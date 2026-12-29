@@ -486,21 +486,21 @@ dotenv = ["python-dotenv"]
 
 [[package]]
 name = "flask-babel"
-version = "4.0.0"
+version = "5.0.0"
 description = "Adds i18n/l10n support for Flask applications."
 optional = false
-python-versions = ">=3.8,<4.0"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "flask_babel-4.0.0-py3-none-any.whl", hash = "sha256:638194cf91f8b301380f36d70e2034c77ee25b98cb5d80a1626820df9a6d4625"},
-    {file = "flask_babel-4.0.0.tar.gz", hash = "sha256:dbeab4027a3f4a87678a11686496e98e1492eb793cbdd77ab50f4e9a2602a593"},
+    {file = "flask_babel-5.0.0-py3-none-any.whl", hash = "sha256:dec73f1d4646db7945c51721d005e76b6e4b4f8b2213132a8a5b40a675f53062"},
+    {file = "flask_babel-5.0.0.tar.gz", hash = "sha256:78e65b171b44b8dcdfb4cb6f78c9604cf7dcd37b9dae183bb0f2b0a16e2b097b"},
 ]
 
 [package.dependencies]
-Babel = ">=2.12"
-Flask = ">=2.0"
-Jinja2 = ">=3.1"
-pytz = ">=2022.7"
+babel = ">=2.12"
+flask = ">=3.0"
+jinja2 = ">=3.1"
+tzdata = {version = "*", markers = "sys_platform == \"win32\""}
 
 [[package]]
 name = "flask-bcrypt"
@@ -1735,18 +1735,6 @@ files = [
 filelock = ">=3.16.1"
 
 [[package]]
-name = "pytz"
-version = "2026.1.post1"
-description = "World timezone definitions, modern and historical"
-optional = false
-python-versions = "*"
-groups = ["main"]
-files = [
-    {file = "pytz-2026.1.post1-py2.py3-none-any.whl", hash = "sha256:f2fd16142fda348286a75e1a524be810bb05d444e5a081f37f7affc635035f7a"},
-    {file = "pytz-2026.1.post1.tar.gz", hash = "sha256:3378dde6a0c3d26719182142c56e60c7f9af7e968076f31aae569d72a0358ee1"},
-]
-
-[[package]]
 name = "pywin32"
 version = "311"
 description = "Python for Window Extensions"
@@ -2246,6 +2234,19 @@ files = [
 markers = {ci = "python_version == \"3.12\""}
 
 [[package]]
+name = "tzdata"
+version = "2026.6"
+description = "Provider of IANA time zone data"
+optional = false
+python-versions = ">=2"
+groups = ["main"]
+markers = "sys_platform == \"win32\""
+files = [
+    {file = "tzdata-2026.6-py2.py3-none-any.whl", hash = "sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"},
+    {file = "tzdata-2026.6.tar.gz", hash = "sha256:85d2cd9c09f81f0bb29db27759fc83af4f1e620efb814f8c5bf8b4cc4feece6d"},
+]
+
+[[package]]
 name = "urllib3"
 version = "2.8.0"
 description = "HTTP library with thread-safe connection pooling, file post, and more."
@@ -2432,4 +2433,4 @@ pg-binary = []
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "b68ec27e6cea3cbe566ce910ef25b157d602a8523830d8850c82cc4c13230ad1"
+content-hash = "48433a4d08ba486625e87293d5af1235834bc38677e01a927e63fd4a06f545c4"
