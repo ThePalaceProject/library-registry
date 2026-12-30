@@ -2188,14 +2188,14 @@ testing = ["devpi-process (>=1.1.1)", "pytest (>=9.0.2)", "pytest-mock (>=3.15.1
 
 [[package]]
 name = "tox-docker"
-version = "5.0.0"
+version = "6.0.0"
 description = "Manage lifecycle of docker containers during Tox test runs"
 optional = false
-python-versions = "*"
+python-versions = ">=3.11"
 groups = ["ci"]
 files = [
-    {file = "tox_docker-5.0.0-py3-none-any.whl", hash = "sha256:7dd7293ea286dff422eab6c23a70652147b275eb436c02e97a90ac59ba41f8a8"},
-    {file = "tox_docker-5.0.0.tar.gz", hash = "sha256:3cbfe70713910b9dbb9f74e20a5c42f19da42d375bac7d6a3ccc11aed0738d7a"},
+    {file = "tox_docker-6.0.0-py3-none-any.whl", hash = "sha256:46170e689c50a50a41a08644820c2fa44225b8a950c4c0971e72e3f564c5195a"},
+    {file = "tox_docker-6.0.0.tar.gz", hash = "sha256:ac0bc8f09839de638b73d19e380090b4549150fcd75a8e63e17b5b4aec1b9ff1"},
 ]
 
 [package.dependencies]
@@ -2433,4 +2433,4 @@ pg-binary = []
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "48433a4d08ba486625e87293d5af1235834bc38677e01a927e63fd4a06f545c4"
+content-hash = "0d7feabb012e430af763650c84c3d634bc972499712f1b733c5011b87400366f"
