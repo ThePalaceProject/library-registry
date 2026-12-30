@@ -52,7 +52,7 @@ pg-binary = ["psycopg2-binary"]
 dunamai = "^1.16.0"
 pre-commit = "^4.5"
 tox = "^4.4"
-tox-docker = "^5.0"
+tox-docker = "^6.0"
 tox-gh-actions = "^3.0"
 
 [tool.poetry.group.dev.dependencies]
