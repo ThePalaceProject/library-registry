@@ -486,14 +486,14 @@ dotenv = ["python-dotenv"]
 
 [[package]]
 name = "flask-babel"
-version = "5.0.0"
+version = "5.1.0"
 description = "Adds i18n/l10n support for Flask applications."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "flask_babel-5.0.0-py3-none-any.whl", hash = "sha256:dec73f1d4646db7945c51721d005e76b6e4b4f8b2213132a8a5b40a675f53062"},
-    {file = "flask_babel-5.0.0.tar.gz", hash = "sha256:78e65b171b44b8dcdfb4cb6f78c9604cf7dcd37b9dae183bb0f2b0a16e2b097b"},
+    {file = "flask_babel-5.1.0-py3-none-any.whl", hash = "sha256:22063b31581fff3639324ec16ab7a49a04a68cb579565b996a45bc79d0ee8839"},
+    {file = "flask_babel-5.1.0.tar.gz", hash = "sha256:9ea855835be0da8661783e6ddf2c3c6ae88ada8fd217f87b7a00d0c404d4952c"},
 ]
 
 [package.dependencies]
@@ -2433,4 +2433,4 @@ pg-binary = []
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "0d7feabb012e430af763650c84c3d634bc972499712f1b733c5011b87400366f"
+content-hash = "924a6e884dc595b8df5ef860a895e6fa9c0d84d442b53ad1268d1aabf855cd6e"
